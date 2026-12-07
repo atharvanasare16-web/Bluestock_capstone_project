@@ -172,6 +172,3 @@ pip install -r requirements.txt
 
 streamlit run dashboard/app.py
 
-## Author
-
-Ashutosh Raj
